@@ -38,7 +38,7 @@ public class RegistroPeralta {
 
             Inventory inv = new Inventory();
 
-            inv.setFecha(new Date());   // ✅ ESTA ES LA LÍNEA CORRECTA
+            inv.setFecha(new Date());   
             inv.setProduct(prod);
             inv.setCostoIngreso(costo);
             inv.setMotivoIngreso(motivo);

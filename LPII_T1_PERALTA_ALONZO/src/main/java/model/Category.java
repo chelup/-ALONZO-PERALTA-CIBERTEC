@@ -9,7 +9,7 @@ public class Category {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name="id_cat") // coincide con la columna real
+    @Column(name="id_cat")
     private int idCat;
 
     @Column(name="descripcion", nullable=false, length=60)

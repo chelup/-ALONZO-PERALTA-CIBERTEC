@@ -21,7 +21,7 @@ public class ListadoPeralta {
         System.out.println(" LISTADO INVENTARIOS ");
 
         for (Inventory inv : lista) {
-            System.out.println("----------------------");
+            System.out.println("--------------");
             System.out.println("Inventario: " + inv.getIdInv());
             System.out.println("Fecha: " + inv.getFecha());
             System.out.println("Producto: " + inv.getProduct().getNomProd());

@@ -31,6 +31,6 @@ public class Product {
     public void setCategory(Category category) { this.category = category; }
 
     public int getStockActual() { return stockActual; }
-    public void setStockActual(int stockActual) { this.stockActual = stockActual; }
+    public void  setStockActual(int stockActual) { this.stockActual = stockActual; }
 }
 

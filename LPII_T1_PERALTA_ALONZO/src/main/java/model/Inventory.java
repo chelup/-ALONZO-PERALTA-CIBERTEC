@@ -9,11 +9,11 @@ public class Inventory {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id_inv")          // 🔧 ARREGLADO
+    @Column(name = "id_inv")       
     private int idInv;
 
     @Temporal(TemporalType.TIMESTAMP)
-    @Column(name = "fecha")           // 🔧 explícito
+    @Column(name = "fecha")         
     private Date fecha = new Date();
 
     @ManyToOne
